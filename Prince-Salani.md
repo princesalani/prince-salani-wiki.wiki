@@ -10,7 +10,7 @@ Prince started his digital marketing career in 2019. On September 1, 2022, he fo
 
 Prince Salani
 |-
-|**Born**: 01/01/1997 - Inderlok (now govindpuri) New Delhi, India
+|**Born**: 01/01/1997 - Inderlok, New Delhi, India
 |**Nationality**: India
 |**Height**: 1.80m
 |**Education**: Delhi University
