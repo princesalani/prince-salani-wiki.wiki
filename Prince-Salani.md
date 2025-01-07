@@ -1,5 +1,3 @@
-![Prince Salani Portrait](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Prince_Salani_Black_%26_White_2023.jpg/200px-Prince_Salani_Black_%26_White_2023.jpg)
-
 **Prince Kumar** _(born 1 January 1997)_ popularly known as Prince Salani, is an Indian entrepreneur. He is the founder of Digital Hours. Prince is best known for his work in digital marketing and social media strategy.
 
 # Personal life
