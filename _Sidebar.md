@@ -10,7 +10,7 @@
 
 **Height:** 1.80m
 
-**Occupations:** Entrepreneur
+**Occupations:** [Entreprenur](https://www.crunchbase.com/person/prince-salani-d26c)
 
 **Parents:** Subhash Kumar (father) - Ritu (mother)
 
