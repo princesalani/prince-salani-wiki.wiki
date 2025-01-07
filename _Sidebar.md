@@ -6,7 +6,7 @@
 
 **Nationality:** Indian
 
-**Other names:** Prince Kumar
+**Other names:** [Prince Kumar](https://www.wikitree.com/wiki/Kumar-257)
 
 **Height:** 1.80m
 
@@ -18,7 +18,7 @@
 
 **Family:** Salani
 
-**Known for:** Founder of Digital Hours
+**Known for:** Founder of [Digital Hours](https://www.crunchbase.com/organization/digital-hours)
 
 **Years active:** 2022-present
 
