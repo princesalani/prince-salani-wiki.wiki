@@ -6,6 +6,10 @@ Prince Salani was born in Inderlok, New Delhi, India, in 1997. His father, Subha
 # Career
 Prince started his digital marketing career in 2019. On September 1, 2022, he founded Digital Hours, a digital marketing company, and became India's youngest entrepreneur.
 
+# Digital Hours
+Digital Hours was founded by Prince Salani in 2022. It is a digital marketing company specializing in performance marketing. Its services include SMM, content marketing, analytics, SEO, and website design.
+
+
 Prince Salani
 |-
 |**Born**: 01/01/1997 - Inderlok, New Delhi, India
