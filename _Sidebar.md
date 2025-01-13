@@ -1,10 +1,10 @@
 ![Prince Salani Portrait](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Prince_Salani_Black_%26_White_2023.jpg/356px-Prince_Salani_Black_%26_White_2023.jpg)
 
-**Name:** Prince Salani
+**Name:**             Prince Salani
 
-**Born:** 1 January 1997 (age 28) [Inderlok, New Delhi, India](https://www.imdb.com/name/nm12979664/?ref_=nmbio_rvi_t_1)
+**Born:**             1 January 1997 (age 28) [Inderlok, New Delhi, India](https://www.imdb.com/name/nm12979664/?ref_=nmbio_rvi_t_1)
 
-**Nationality:** Indian
+**Nationality:**      Indian
 
 **Other names:** [Prince Kumar](https://www.wikitree.com/wiki/Kumar-257)
 
