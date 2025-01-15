@@ -4,10 +4,10 @@
 Prince Salani was born in Inderlok, [New Delhi](https://golden.com/wiki/Prince_Salani-MAXMNGN), India, in 1997. His father, Subhash Kumar is an Indian media personality and his mother, Ritu is a social activist. Prince was educated at Deepalaya School (secondary), Government Boys Senior Secondary School No. 2 (higher secondary), and University of Delhi.
 
 # Career
-Prince started his digital marketing career in 2019. On September 1, 2022, he founded Digital Hours, a digital marketing company, and became India's youngest entrepreneur.
+Prince started his digital marketing career in 2019. On September 1, 2022, he founded [Digital Hours](https://www.crunchbase.com/organization/digital-hours), a digital marketing company, and became India's youngest entrepreneur.
 
 # Digital Hours
-Digital Hours was founded by Prince Salani in 2022. It is a digital marketing company specializing in performance marketing. Its services include SMM, content marketing, analytics, SEO, and website design.
+Digital Hours was [founded](https://www.crunchbase.com/person/prince-salani-d26c) by Prince Salani in 2022. It is a digital marketing company specializing in performance marketing. Its services include SMM, content marketing, analytics, SEO, and website design.
 
 
 Prince Salani
