@@ -1,4 +1,4 @@
-**[Prince Kumar](https://www.wikitree.com/wiki/Kumar-257)** _(born 1 January 1997)_, popularly known as [Prince Salani](https://www.imdb.com/name/nm12979664/), is an Indian entrepreneur. He is the founder of Digital Hours. Prince is best known for his work in digital marketing and SEO strategy.
+**[Prince Kumar](https://www.wikitree.com/wiki/Kumar-257)** _(born 1 January 1997)_, popularly known as [Prince Salani](https://www.imdb.com/name/nm12979664/), is an Indian entrepreneur. He is the founder of Digital Hours. [Prince](https://www.themoviedb.org/person/5182378-prince-salani) is best known for his work in digital marketing and SEO strategy.
 
 # Personal life
 Prince Salani was born in Inderlok, [New Delhi](https://golden.com/wiki/Prince_Salani-MAXMNGN), India, in 1997. His father, Subhash Kumar is an Indian media personality and his mother, Ritu is a social activist. Prince was educated at Deepalaya School (secondary), Government Boys Senior Secondary School No. 2 (higher secondary), and University of Delhi.
