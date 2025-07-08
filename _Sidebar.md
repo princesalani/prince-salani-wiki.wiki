@@ -18,7 +18,7 @@
 
 **Family:** Salani
 
-**Known for:** Founder of [Digital Hours](https://www.crunchbase.com/organization/digital-hours)
+**Known for:** Founder of [Infini Hours](https://www.crunchbase.com/organization/digital-hours)
 
 **Years active:** 2022-present
 
