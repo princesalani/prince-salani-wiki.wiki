@@ -2,7 +2,7 @@
 
 **Name:** Prince Salani
 
-**Born:** 1 January 1997 (age 28) [Inderlok, New Delhi, India](https://www.imdb.com/name/nm12979664/?ref_=nmbio_rvi_t_1)
+**Born:** 1 January 2001 (age 25) [Inderlok, New Delhi, India](https://www.imdb.com/name/nm12979664/?ref_=nmbio_rvi_t_1)
 
 **Nationality:** Indian
 
