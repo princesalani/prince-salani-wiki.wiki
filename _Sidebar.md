@@ -1,4 +1,4 @@
-Prince Kumar Salani Image In 2021.jpg
+![alt](https://www.freelancipedia.com/wiki/File:Prince_Kumar_Salani_Image_In_2021.jpg)
 
 **Name:** Prince Salani
 
