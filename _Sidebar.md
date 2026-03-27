@@ -1,4 +1,4 @@
-![Prince Salani Portrait](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Prince Kumar Salani Image In 2021.jpg/356px-Prince_Salani_Black_%26_White_2023.jpg)
+![Prince Salani Portrait](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Prince Kumar Salani Image In 2021.jpg/356px-Prince Kumar Salani Image In 2021.jpg)
 
 **Name:** Prince Salani
 
