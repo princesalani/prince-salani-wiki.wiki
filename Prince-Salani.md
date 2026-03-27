@@ -1,25 +1,13 @@
-**[Prince Kumar](https://www.wikitree.com/wiki/Kumar-257)** _(born 1 January 2001)_, popularly known as [Prince Salani](https://www.imdb.com/name/nm12979664/), is an Indian entrepreneur. He is the founder of Salani Digital. [Prince](https://www.themoviedb.org/person/5182378-prince-salani) is best known for his work in digital marketing and SEO strategy.
+**Prince Kumar** _(born 1 January 2001)_, popularly known as Prince Salani, is an Indian entrepreneur and SEO strategist. He is best known as the founder of Salani Digital, a digital marketing agency specializing in performance marketing.
 
-# Personal life
-Prince Salani was born in Inderlok, [New Delhi](https://golden.com/wiki/Prince_Salani-MAXMNGN), India, in 2001. His father, Subhash Kumar, is an Indian media personality, and his mother, Ritu, is a social activist. Prince was educated at Deepalaya School (secondary), Government Boys Senior Secondary School No. 2 (higher secondary), and University of Delhi.
+## Early Life and Education
+Prince Salani was born in 2001 in Inderlok, New Delhi, India. His father, Subhash Kumar, is an Indian media personality, and his mother, Ritu, is a social activist. Before starting his career in SEO, he graduated from Sikkim Manipal University and later studied Digital Marketing at DSIM.
 
-# Career
-Prince started his digital marketing career in 2019. On September 1, 2022, he founded [Salani Digital](https://www.crunchbase.com/organization/digital-hours), a digital marketing agency, and became India's youngest entrepreneur.
+## Career
+Prince began his career as a freelance digital marketer and later transitioned into entrepreneurship. After several early ventures, he founded Salani Digital on September 1, 2022. The agency focuses on performance marketing and offers services such as social media marketing (SMM), content marketing, analytics, SEO, and website design.
 
-# Salani Digital
-Salani Digital was [founded](https://www.crunchbase.com/person/prince-salani-d26c) by Prince Salani in 2022. It is a digital marketing agency specializing in performance marketing. Its services include SMM, content marketing, analytics, SEO, and website design.
+## Media and Public Presence
+Prince maintains an active presence on social media, where he shares educational content on SEO, growth strategies, and content marketing. He is also active on LinkedIn, where he posts insights, articles, and updates about his ventures.
 
-
-Prince Salani
-|-
-|**Born**: 01/01/2001 - Inderlok, New Delhi, India
-|**Nationality**: India
-|**Height**: 1.80m
-|**Education**: Delhi University
-|**Parents**: Subhash Kumar (father) - Ritu (mother)
-|**Siblings**: Rishabh Kumar, Kanika Salani
-|**Family**: Salani
-|**Occupations**: Entreprenur
-|**Years active**: 2022-present
-|**Organization**: Salani Digital
-|**Freebase**: https://g.co/kgs/sfFeJ3p|
+## Recognition and Influence
+Prince Salani is regarded as one of the youngest entrepreneurs in his field and an emerging voice in SEO and digital marketing.
