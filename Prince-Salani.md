@@ -11,3 +11,14 @@ Prince maintains an active presence on social media, where he shares educational
 
 ## Recognition and Influence
 Prince Salani is regarded as one of the youngest entrepreneurs in his field and an emerging voice in SEO and digital marketing.
+
+== External links ==
+*[https://princesalani.tumblr.com Prince Salani] on [[wikipedia:Tumblr|'''''Tumblr''''']]
+*[https://facebook.com/princesalaniofficial Prince Salani] on [[wikipedia:Facebook|'''''Facebook''''']]
+*[https://www.linkedin.com/in/princesalaniofi Prince Salani] on [[wikipedia:LinkedIn|'''''Linkedin''''']]
+* [https://instagram.com/princesalaniofficial Prince Salani] on [[wikipedia:Instagram|'''''Instgaram''''']]
+* [https://twitter.com/princesalaniofi Prince Salani] on [[wikipedia:Twitter|'''''Twitter''''']]
+* [https://www.pinterest.com/princesalaniofi Prince Salani] on [[wikipedia:Pinterest|'''''Pinterest''''']]
+*[https://www.quora.com/profile/Prince-Salani-1 Prince Salani] on [[wikipedia:Quora|'''''Quora''''']]
+*[https://medium.com/@princesalaniofficial Prince Salani] on [[wikipedia:Medium|'''''Medium''''']]
+*[https://myspace.com/salani_ Prince Salani] on [[wikipedia:Myspace|'''''Myspace''''']]
